@@ -37,7 +37,9 @@ void mergeSort(int low, int high) {
     mergeSort(low, mid);
     mergeSort(mid + 1, high);
 
-    int i = low, j = mid + 1, k = low;
+    int i = low;
+    int j = mid + 1;
+    int k = low;
 
     while (i <= mid && j <= high){
         if (arr[i] <= arr[j]) {
@@ -53,7 +55,7 @@ void mergeSort(int low, int high) {
     while (j <= high) {
         B[k] = arr[j];
         j++;
-        k++;
+        k = k + 1;
     }
     while (i <= mid) {
         B[k] = arr[i];
@@ -73,3 +75,8 @@ void output() {
     cout << endl;
 }
 
+int main() {
+    input();
+    mergeSort(0, n - 1);
+    output();
+}
