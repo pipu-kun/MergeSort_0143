@@ -18,7 +18,9 @@ void input() {
         }
     }
 
-
+    cout << "\n-------------------" << endl;
+    cout << "Masukan Elemen Array " << endl;
+    cout << "\n-------------------" << endl;
 
     
 }
