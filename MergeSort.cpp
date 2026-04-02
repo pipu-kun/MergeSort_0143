@@ -10,6 +10,14 @@ void input() {
         cout << "Masukan Panjang Array : ";
         cin >> n;
 
+        if (n < 20) {
+            break;
+        }
+        else {
+            cout << "\nPanjang Array Maksimal 20" << endl;
+        }
+    }
+
 
 
     
